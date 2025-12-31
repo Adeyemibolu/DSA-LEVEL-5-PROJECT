@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 5 DSA Projects</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+        <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="script.js"></script>
+
+</head>
+<body>
+    <header class="site-header">
+      <h1 class="site-title">Level 5 DSA Projects</h1>
+    </header>
+
+    <main class="container">
+      <section class="card" onclick="show('contact')">
+        <div class="card-icon"><i class="fa-regular fa-address-book"></i></div>
+        <div class="card-body">
+          <h2 class="card-title">Contact Manager</h2>
+          <p class="card-desc">Manage contacts using a JavaScript Map. Add, delete, and search your contacts.</p>
+        </div>
+      </section>
+
+      <section class="card" onclick="show('visitor')">
+        <div class="card-icon"><i class="fa-solid fa-user-check"></i></div>
+        <div class="card-body">
+          <h2 class="card-title">Unique Visitor Tracker</h2>
+          <p class="card-desc">Track unique visitors to a website using a Set data structure.</p>
+        </div>
+      </section>
+
+      <section class="card" onclick="show('queue')">
+        <div class="card-icon"><i class="fa-regular fa-clipboard"></i></div>
+        <div class="card-body">
+          <h2 class="card-title">Task Scheduler</h2>
+          <p class="card-desc">Simulate a task queue using FIFO (First-In-First-Out) logic.</p>
+        </div>
+      </section>
+
+      <section class="card" onclick="show('undo')">
+        <div class="card-icon"><i class="fa-solid fa-arrow-rotate-left"></i></div>
+        <div class="card-body">
+          <h2 class="card-title">Undo/Redo System</h2>
+          <p class="card-desc">Implement undo and redo functionality using two Stacks.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <div id="app"></div>
+
+  <script src="main.js"></script>
+  <script src="contactManager.js"></script>
+  <script src="taskScheduler.js"></script>
+  <script src="undoRedo.js"></script>
+  <script src="visitorTracker.js"></script>
+</body>
+</html>
